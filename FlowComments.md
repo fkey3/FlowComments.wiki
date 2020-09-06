@@ -11,3 +11,18 @@ Condition cards (And… section) are always “true” and do not influence the 
 Action cards (Then… section) do not contain actions and do not influence the way your flows run
 
 Use the cards to add comments, notes or remarks in your flows
+
+  Use the cards to add comments, notes or remarks in your flows.
+### 2 types of flow cards
+* Comment (Notitie)
+To clarify the flow
+* Fixit (Oplossen)
+To point to flows that needs a better solution
+(Specific type makes it easier to search and find...)
+
+## Examples:
+Comments to clarify the flow
+ 
+
+Specific comment to point to flows that needs a better solution:
+![image|240x69](upload://mEjutlkm93GcVF6UaeNJj8vvzgP.png) 
