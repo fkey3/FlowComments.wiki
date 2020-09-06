@@ -20,9 +20,3 @@ To clarify the flow
 To point to flows that needs a better solution
 (Specific type makes it easier to search and find...)
 
-## Examples:
-Comments to clarify the flow
- 
-
-Specific comment to point to flows that needs a better solution:
-![image|240x69](upload://mEjutlkm93GcVF6UaeNJj8vvzgP.png) 
