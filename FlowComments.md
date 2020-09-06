@@ -1,7 +1,7 @@
 ## simple cards to add comments to flows
 Welcome to the FlowComments wiki!
 
-Flowcomments is a homey app.
+Flowcomments is a [Homey](https://github.com/fkey3/FlowComments/wiki/FlowComments) app.
 The app is used to add comment cards to your flow.
 
 The flowcard have no functionality at all. They are just cards with text.
